@@ -411,6 +411,7 @@ void GtkData::set_logos()
 		{ VENDOR_MICROSOFT, "Microsoft.png" },
 		{ VENDOR_PHYTIUM,   "Phytium.png"   },
 		{ VENDOR_AMPERE,    "Ampere.png"    },
+		{ VENDOR_MTK,       "MediaTek.png"  },
 		{ VENDOR_UNKNOWN,   "Unknown.png"   }
 	};
 
