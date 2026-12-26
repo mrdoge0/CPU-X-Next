@@ -1,9 +1,9 @@
 [Desktop Entry]
-Name=CPU-X
+Name=CPU-X Next
 Comment=Gathers information on CPU, motherboard and more
 Exec=@APP_EXEC@
 Icon=io.github.thetumultuousunicornofdarkness.cpu-x
 Type=Application
 Categories=GTK;System;
 Terminal=false
-Keywords=CPU;system;core;speed;clock;rate;Intel;AMD;motherboard;
+Keywords=CPU;system;core;speed;clock;rate;Intel;AMD;motherboard;CPU-X
