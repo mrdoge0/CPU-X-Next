@@ -73,7 +73,7 @@ int call_libcpuid_static(Data &data)
 		{ VENDOR_CAVIUM,    "Cavium"                              },
 		{ VENDOR_DEC,       "Digital Equipment Corporation"       },
 		{ VENDOR_FUJITSU,   "Fujitsu"                             },
-		{ VENDOR_HISILICON, "HiSilicon"                           },
+		{ VENDOR_HISILICON, "Huawei"                              },
 		{ VENDOR_INFINEON,  "Infineon"                            },
 		{ VENDOR_FREESCALE, "Motorola or Freescale Semiconductor" },
 		{ VENDOR_NVIDIA,    "NVIDIA"                              },
@@ -86,6 +86,7 @@ int call_libcpuid_static(Data &data)
 		{ VENDOR_MICROSOFT, "Microsoft"                           },
 		{ VENDOR_PHYTIUM,   "Phytium"                             },
 		{ VENDOR_AMPERE,    "Ampere Computing"                    },
+		{ VENDOR_MTK,       "MediaTek"                            },
 		{ VENDOR_UNKNOWN,   _("unknown")                          }
 	};
 
